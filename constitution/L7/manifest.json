@@ -2,7 +2,7 @@
   "book": "L7",
   "title": "Reglas de Materialización Institucional",
   "version": "0.1.0",
-  "status": "Draft",
+  "status": "Published",
   "levels": 5,
   "articles": 50,
   "dependsOn": [
@@ -17,7 +17,8 @@
   ],
   "source": {
     "official": "BOOK.md",
-    "historical": "original/L7-001-Reglas-de-Materializacion-Institucional.docx"
+    "historical": "original/L7-001-Reglas-de-Materializacion-Institucional.docx",
+    "migration": "human-reviewed"
   },
-  "notes": "Artículos L7-001 … L7-050. Niveles I–V. Preparado para LEVEL-1.md … LEVEL-5.md y articles/."
+  "notes": "DECLARED_ARTICLE_COUNT=50. HISTORICAL_ARTICLE_BODIES=51. HISTORICAL_UNIQUE_IDS=49. L7-013=DUPLICATE (Capacidad de Explicabilidad Institucional, dos cuerpos idénticos, ambos preservados). L7-023=DUPLICATE (Coordinación de la Materialización Institucional, dos cuerpos idénticos, ambos preservados). L7-032=MISSING (no reconstruido). Niveles I–V. Migración human-reviewed. Official=YES. Published=YES. L7_HUMAN_PUBLICATION_DECISION=ACCEPTED (2026-09-02). L7_HUMAN_DECISION_GATE=COMPLETED (2026-09-02). Versión 0.1.0 no incrementada; status JSON Published. Validación PASS 01–03 CLOSED_WITH_OPEN_ITEMS. Open items N-01…N-16 preservados. N-01 COMPATIBLE_WITH_OBSERVATION; N-02 PRESERVE_AS_LAYER_SPECIFIC_CAPABILITIES; N-03 PRESERVE_AS_MATERIALIZATION_BOUNDARY; N-04 PRESERVE_AS_L7_MATERIALIZATION_ASSURANCE; N-05 ACCEPTED_AS_NON_EQUIVALENCE_TO_TRUTH; N-06 PRESERVE_AS_LAYER_SCOPED_GOVERNANCE; N-07 PRESERVE_AS_REPRESENTATIONAL_EVOLUTION; N-08 PRESERVE_AS_OPEN_BOUNDARY_TO_L8; N-09 PRESERVE_AS_DOCUMENTARY_TRACEABILITY; N-10 PRESERVE; N-11 PRESERVE_AS_CONTEXTUAL_LAYER_MEANING; N-12 PRESERVE_AS_DEPENDENCY_TO_L5; N-13 PRESERVE_AS_LAYER_BOUNDARY; N-14 PRESERVE_AS_NON_CANONICAL_MATERIALIZATION; N-15 PRESERVE_AS_LAYERED_BOUNDARY; N-16 ACCEPT_CANONICAL_TITLE_FROM_SOURCE_DOCX. ACTION_STATUS=EXPRESSION_SLOT; AUTHORITY_STATUS=OPEN; PRECONDITION_STATUS=OPEN; KNOWLEDGE_STATUS=OPEN; EVOLUTION_STATUS=OPEN; IA_BOUNDARY_STATUS=OPEN; L3DA_BOUNDARY=OPEN; L7_L8_BOUNDARY=OPEN. HISTORICAL_ANOMALIES_DECISION=PRESERVE."
 }
