@@ -40,7 +40,7 @@ Autorización de publicación del Libro. No modifica artículos. No equivale a t
 
 `human-reviewed`
 
-Materialización GATE B. Validación L5 PASS 01–03 cerrada (`CLOSED_WITH_OPEN_ITEMS`). Fidelidad materializada `SUCCESS_WITH_OBSERVATIONS`. Official y Published son decisiones humanas independientes de la resolución de Open Items.
+Materialización GATE B. Validación L5 PASS 01–03 cerrada (`CLOSED_WITH_OPEN_ITEMS`). Fidelidad materializada `SUCCESS_WITH_OBSERVATIONS`. `L5_HUMAN_PUBLICATION_DECISION=ACCEPTED` (2026-09-02). Official y Published son decisiones humanas independientes de la resolución de Open Items.
 
 ## Artículos
 

@@ -11,7 +11,7 @@
 > **SHA-256 del DOCX:** `27242cdc13ac51e04d130abf7165e655bd9c270b6360fb67e507572ccc14159b`
 > **Materialización:** L5 — CONTROLLED DOCUMENTARY MATERIALIZATION (GATE B; 2026-09-01)
 > **Estado de migración:** `human-reviewed`
-> **Autoridad efectiva (CDR-001):** `BOOK.md` es el path canónico previsto (`source.official`). Validación L5 PASS 01–03 cerrada (`CLOSED_WITH_OPEN_ITEMS`). Materialización `SUCCESS_WITH_OBSERVATIONS`. Official y Published son decisiones humanas de estado documental; no reabren ni resuelven N-01…N-13.
+> **Autoridad efectiva (CDR-001):** `BOOK.md` es el path canónico previsto (`source.official`). Validación L5 PASS 01–03 cerrada (`CLOSED_WITH_OPEN_ITEMS`). Materialización `SUCCESS_WITH_OBSERVATIONS`. `L5_HUMAN_PUBLICATION_DECISION=ACCEPTED` (2026-09-02). Official y Published son decisiones humanas de estado documental; no reabren ni resuelven N-01…N-13.
 > **Artículos materializados:** 15 (`L5-001` … `L5-015`). No existe `L5-016`.
 > **Niveles internos numerados:** 0. El DOCX contiene un único «Propósito del Nivel» no numerado que cubre `L5-001` … `L5-015`. No se crean `LEVEL-*.md`.
 > **Identidad:** L5 es Seguridad y Privacidad Institucional. **L5 ≠ L4 ≠ L3 ≠ L3-DA.**

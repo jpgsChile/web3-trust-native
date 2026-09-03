@@ -2,7 +2,7 @@
   "book": "L6",
   "title": "Reglas de Infraestructura",
   "version": "0.1.0",
-  "status": "Draft",
+  "status": "Published",
   "levels": 5,
   "articles": 50,
   "dependsOn": [
@@ -16,7 +16,8 @@
   ],
   "source": {
     "official": "BOOK.md",
-    "historical": "original/L6-001-Reglas-de-Infraestructura.docx"
+    "historical": "original/L6-001-Reglas-de-Infraestructura.docx",
+    "migration": "human-reviewed"
   },
-  "notes": "Artículos L6-001 … L6-050 (conteo provisional desde fuente histórica). Niveles I–V."
+  "notes": "DECLARED_ARTICLE_COUNT=50. HISTORICAL_ARTICLE_BODIES=45. HISTORICAL_UNIQUE_IDS=44. DUPLICATE_IDS=L6-021 (Despliegue Institucional y Principio de Operación Institucional, ambos preservados). MISSING_IDS=L6-006…010 y L6-040 (no reconstruidos). Niveles I–V. Migración human-reviewed. Official=YES. Published=YES. L6_HUMAN_PUBLICATION_DECISION=ACCEPTED (2026-09-02). Versión 0.1.0 no incrementada; status JSON Published. Validación PASS 01–03 CLOSED. Open items N-01…N-17 preservados. N-01 PRESERVE_DUPLICATE; N-02 PRESERVE_AS_HISTORICAL_ANOMALY; N-05 PRESERVE_AS_INHERITED_AUTHORITY. ACTION_STATUS=EXPRESSION_SLOT; AUTHORITY_STATUS=OPEN; PRECONDITION_STATUS=OPEN."
 }
