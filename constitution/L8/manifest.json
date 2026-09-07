@@ -2,7 +2,7 @@
   "book": "L8",
   "title": "Reglas de los Agentes Institucionales",
   "version": "0.1.0",
-  "status": "Draft",
+  "status": "Published",
   "levels": 5,
   "articles": 0,
   "dependsOn": [
@@ -18,7 +18,8 @@
   ],
   "source": {
     "official": "BOOK.md",
-    "historical": "original/L8-001-Reglas-de-los-Agentes-Institucionales.docx"
+    "historical": "original/L8-001-Reglas-de-los-Agentes-Institucionales.docx",
+    "migration": "human-reviewed"
   },
-  "notes": "Cinco niveles detectados. Numeración de artículos pendiente de formalizar en la migración a Markdown."
+  "notes": "Cinco niveles: Identidad, Capacidades, Operación, Aseguramiento, Evolución del Agente Institucional. articles=0 (cero artículos formales; numeración no introducida). Migración human-reviewed. Official=YES. Published=YES. Official proviene de L8_HUMAN_PUBLICATION_GATE Acto 2 ACCEPT (2026-09-06); el esquema JSON no añade campo official. L8_PUBLICATION_DECISION=ACCEPT. L8_HUMAN_PUBLICATION_GATE=COMPLETED. Acto 1 DEFER (silencio) conservado; Acto 2 ACCEPT vigente. Versión 0.1.0 no incrementada; status JSON Published. Validación PASS 01–03 CLOSED_WITH_OPEN_ITEMS. L8_POST_MATERIALIZATION_REVIEW=PASS_WITH_OBSERVATIONS. Open items preservados: IDENTITY_STATUS=OPEN; L3DA_BOUNDARY=OPEN; L7_L8_BOUNDARY=OPEN; IA_BOUNDARY_STATUS=OPEN; AUTHORITY_STATUS=OPEN; ACTION_STATUS=EXPRESSION_SLOT; PRECONDITION_STATUS=OPEN; AUTHORIZATION_STATUS=ESCALATED (N-25); L8_PRINCIPLE_RECTOR_AFFILIATION=DEFERRED; L8_LEVEL_V_STATUS=HISTORICALLY_UNDETERMINED; KNOWLEDGE_STATUS=CONSUMPTION_WITH_OPEN_GOVERNANCE; EVOLUTION_STATUS=SUBORDINATE_AGENT_EVOLUTION."
 }
