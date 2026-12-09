@@ -1,0 +1,22 @@
+{
+  "id": "G01-bind-existing-actor",
+  "kind": "golden",
+  "rule": "D03",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": []
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-1",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "BindingView",
+    "bindingStatus": "VIGENTE",
+    "actorRef": "actor-1",
+    "actorsUnchanged": true
+  }
+}

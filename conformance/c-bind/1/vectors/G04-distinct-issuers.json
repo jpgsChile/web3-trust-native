@@ -1,0 +1,28 @@
+{
+  "id": "G04-distinct-issuers-not-same-subject",
+  "kind": "golden",
+  "rule": "D05",
+  "setup": {
+    "actors": ["actor-1", "actor-2"],
+    "bindings": [
+      {
+        "issuer": "issuer-a",
+        "subject": "same-string",
+        "actorRef": "actor-1",
+        "bindingStatus": "VIGENTE"
+      }
+    ]
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-b", "subject": "same-string" },
+    "actorRef": "actor-2",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "BindingView",
+    "bindingStatus": "VIGENTE",
+    "actorRef": "actor-2"
+  }
+}

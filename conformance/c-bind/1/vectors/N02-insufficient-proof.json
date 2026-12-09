@@ -1,0 +1,19 @@
+{
+  "id": "N02-insufficient-proof",
+  "kind": "negative",
+  "rule": "D02",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": []
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-1",
+    "proof": { "sufficient": false },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "INVALID_PROOF"
+  }
+}

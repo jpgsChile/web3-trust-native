@@ -1,0 +1,20 @@
+{
+  "$id": "c-bind/1/release",
+  "title": "C-BIND/1 release catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact", "profile", "release", "status", "cdr", "cdrPath", "contractPath"],
+  "properties": {
+    "artifact": { "type": "string", "const": "c-bind" },
+    "profile": { "type": "string", "const": "C-BIND/1" },
+    "release": { "type": "string", "const": "1.0.0" },
+    "status": { "type": "string", "const": "ACCEPTED" },
+    "cdr": { "type": "string", "const": "CDR-008" },
+    "cdrPath": { "type": "string", "minLength": 1 },
+    "contractPath": { "type": "string", "minLength": 1 },
+    "schemas": { "type": "array", "items": { "type": "string" } },
+    "conformance": { "type": "string" },
+    "validator": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

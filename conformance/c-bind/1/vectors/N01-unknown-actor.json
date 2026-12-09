@@ -1,0 +1,19 @@
+{
+  "id": "N01-bind-unknown-actor",
+  "kind": "negative",
+  "rule": "D03",
+  "setup": {
+    "actors": [],
+    "bindings": []
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "missing",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "UNKNOWN_ACTOR"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "N03-second-authsubject-conflict",
+  "kind": "negative",
+  "rule": "D24",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": [
+      {
+        "issuer": "issuer-a",
+        "subject": "sub-1",
+        "actorRef": "actor-1",
+        "bindingStatus": "VIGENTE"
+      }
+    ]
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-b", "subject": "sub-2" },
+    "actorRef": "actor-1",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "CONFLICT"
+  }
+}

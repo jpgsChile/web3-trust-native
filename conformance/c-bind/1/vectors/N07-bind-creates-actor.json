@@ -1,0 +1,20 @@
+{
+  "id": "N07-bind-must-not-create-actor",
+  "kind": "negative",
+  "rule": "D03",
+  "setup": {
+    "actors": [],
+    "bindings": []
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "new-actor",
+    "createsActor": true,
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "UNKNOWN_ACTOR"
+  }
+}

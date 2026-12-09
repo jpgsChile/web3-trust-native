@@ -1,0 +1,26 @@
+{
+  "id": "N04-other-actorref-conflict",
+  "kind": "negative",
+  "rule": "D14",
+  "setup": {
+    "actors": ["actor-1", "actor-2"],
+    "bindings": [
+      {
+        "issuer": "issuer-a",
+        "subject": "sub-1",
+        "actorRef": "actor-1",
+        "bindingStatus": "VIGENTE"
+      }
+    ]
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-2",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "CONFLICT"
+  }
+}

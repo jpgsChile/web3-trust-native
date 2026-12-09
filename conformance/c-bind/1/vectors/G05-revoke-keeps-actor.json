@@ -1,0 +1,28 @@
+{
+  "id": "G05-revoke-keeps-actor",
+  "kind": "golden",
+  "rule": "D07",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": [
+      {
+        "issuer": "issuer-a",
+        "subject": "sub-1",
+        "actorRef": "actor-1",
+        "bindingStatus": "VIGENTE"
+      }
+    ]
+  },
+  "op": {
+    "type": "Revoke",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-1",
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "BindingView",
+    "bindingStatus": "REVOCADO",
+    "actorRef": "actor-1",
+    "actorsUnchanged": true
+  }
+}

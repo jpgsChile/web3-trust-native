@@ -1,0 +1,17 @@
+{
+  "id": "N09-resolve-not-found",
+  "kind": "negative",
+  "rule": "D04",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": []
+  },
+  "op": {
+    "type": "Resolve",
+    "actorRef": "actor-1",
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "NOT_FOUND"
+  }
+}

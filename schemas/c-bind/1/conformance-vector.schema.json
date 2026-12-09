@@ -1,0 +1,77 @@
+{
+  "$id": "c-bind/1/conformance-vector",
+  "title": "Conformance vector (harness only)",
+  "description": "Forma de un vector de contrato. proof.sufficient es un stand-in del arnés; no es formato criptográfico. actorRefIsWalletAddress marca no conformidad D11.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "op", "expect"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "kind": { "type": "string", "enum": ["golden", "negative"] },
+    "rule": { "type": "string" },
+    "setup": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "actors": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "bindings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["issuer", "subject", "actorRef", "bindingStatus"],
+            "properties": {
+              "issuer": { "type": "string", "minLength": 1 },
+              "subject": { "type": "string", "minLength": 1 },
+              "actorRef": { "type": "string", "minLength": 1 },
+              "bindingStatus": { "type": "string", "enum": ["VIGENTE", "REVOCADO"] }
+            }
+          }
+        }
+      }
+    },
+    "op": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "enum": ["Bind", "Resolve", "Revoke"] },
+        "authSubject": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "issuer": { "type": "string" },
+            "subject": { "type": "string" }
+          }
+        },
+        "actorRef": { "type": "string" },
+        "proof": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "sufficient": { "type": "boolean" }
+          }
+        },
+        "profileVersion": { "type": "string" },
+        "purpose": { "type": "string" },
+        "actorRefIsWalletAddress": { "type": "boolean" },
+        "createsActor": { "type": "boolean" }
+      }
+    },
+    "expect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["outcome"],
+      "properties": {
+        "outcome": { "type": "string" },
+        "bindingStatus": { "type": "string", "enum": ["VIGENTE", "REVOCADO"] },
+        "actorRef": { "type": "string" },
+        "actorsUnchanged": { "type": "boolean" },
+        "sameBinding": { "type": "boolean" }
+      }
+    }
+  }
+}

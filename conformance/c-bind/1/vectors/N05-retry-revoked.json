@@ -1,0 +1,27 @@
+{
+  "id": "N05-retry-does-not-reactivate",
+  "kind": "negative",
+  "rule": "D14 D07",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": [
+      {
+        "issuer": "issuer-a",
+        "subject": "sub-1",
+        "actorRef": "actor-1",
+        "bindingStatus": "REVOCADO"
+      }
+    ]
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-1",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "REVOKED",
+    "actorsUnchanged": true
+  }
+}

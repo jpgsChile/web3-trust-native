@@ -1,0 +1,20 @@
+{
+  "id": "N06-actorref-is-wallet",
+  "kind": "negative",
+  "rule": "D11",
+  "setup": {
+    "actors": ["0xabc"],
+    "bindings": []
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "0xabc",
+    "actorRefIsWalletAddress": true,
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1"
+  },
+  "expect": {
+    "outcome": "NONCONFORMANT"
+  }
+}

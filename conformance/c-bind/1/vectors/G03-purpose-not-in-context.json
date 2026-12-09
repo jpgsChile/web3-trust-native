@@ -1,0 +1,30 @@
+{
+  "id": "G03-purpose-not-in-context",
+  "kind": "golden",
+  "rule": "D23",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": [
+      {
+        "issuer": "issuer-a",
+        "subject": "sub-1",
+        "actorRef": "actor-1",
+        "bindingStatus": "VIGENTE"
+      }
+    ]
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-1",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/1",
+    "purpose": "other-purpose"
+  },
+  "expect": {
+    "outcome": "BindingView",
+    "bindingStatus": "VIGENTE",
+    "actorRef": "actor-1",
+    "sameBinding": true
+  }
+}

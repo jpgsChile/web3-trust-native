@@ -1,0 +1,19 @@
+{
+  "id": "N08-unsupported-version",
+  "kind": "negative",
+  "rule": "D09",
+  "setup": {
+    "actors": ["actor-1"],
+    "bindings": []
+  },
+  "op": {
+    "type": "Bind",
+    "authSubject": { "issuer": "issuer-a", "subject": "sub-1" },
+    "actorRef": "actor-1",
+    "proof": { "sufficient": true },
+    "profileVersion": "C-BIND/2"
+  },
+  "expect": {
+    "outcome": "UNSUPPORTED_VERSION"
+  }
+}
