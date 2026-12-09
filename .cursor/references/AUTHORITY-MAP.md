@@ -31,8 +31,9 @@ La existencia de `constitution/Lx/BOOK.md` **no** implica por sí sola que el Li
 | `constitution/L2/BOOK.md` | Reglas de Protocolo; cuerpo MD materializado B0–B14 | Migración **`human-reviewed`**; Draft `0.1.0`; **no** Official; **no** Published. |
 | `constitution/L3/BOOK.md` | Canon de Dominio; cuerpo MD materializado B0–B12 (DOCX 0–`FIN`) | Migración **`official`** (L3-PROM1; cierre del Libro); revisión humana aceptada; Draft `0.1.0`; **no** Official de ecosistema; **no** Published; **no** L3-COMPLETE. Norma efectiva del Libro (CDR-001). Migración ≠ publicación. |
 | `constitution/L3/original/L3-001-Canon-de-Dominio.docx` | Fuente histórica inmutable de L3 | Ancla de fidelidad; DOCX intacto. No se sustituye por BOOK como publicación. |
-| `constitution/L4`–`L8`, `L3-DA` `BOOK.md` | Entrada canónica futura | Stubs — **no** norma publicada en MD; cuerpo en `original/*.docx`; campo `source.migration` ausente (`historical-only`) |
-| `constitution/*/original/*.docx` | Fuente histórica inmutable | De facto cuando BOOK es stub; ancla de fidelidad si BOOK está pendiente de review |
+| `constitution/L3-DA/BOOK.md` | Fundamentos del Lenguaje Formal | Materializado; migración **`pending-human-review`**; Draft `0.1.0`; **no** Official; **no** Published. DOCX histórico = ancla de fidelidad. |
+| `constitution/L4`–`L8` `BOOK.md` | UNE / Seguridad / Infraestructura / Materialización / Agentes Institucionales | Materializados; migración **`human-reviewed`**; Published `0.1.0` **a nivel de Libro** (Official/Published de Libro ≠ Official/Published de ecosistema). DOCX histórico = ancla de fidelidad. Open Items preservados. |
+| `constitution/*/original/*.docx` | Fuente histórica inmutable | Ancla de fidelidad; no se sustituye por BOOK como única fuente de fidelidad histórica |
 | `CONSTITUTION.md` | **Carta Constitucional** (declarativa) | Orientadora; **no** sustituye artículos de L0 |
 | `STANDARD.md` | Gobernanza / procesos / CDR / versionado / publicación | Procesal subordinada — **no** normativa superior |
 | `meta-specification/**` | Explica el estándar | Metaespecificación |
@@ -82,9 +83,9 @@ Conflicto STANDARD vs Constitución → gana la **Constitución** (Libros).
 ## Versionado (CDR-003) — operativo
 
 - Distinguir **VERSIÓN** (semver por plano) de **ESTADO** (migración / publicación / decisión).  
-- `bookVersion` actual de Libros: **0.1.0** + Draft.  
+- `bookVersion` actual de Libros: **0.1.0**. Estado por Libro: L0–L3 / L3-DA = Draft; L4–L8 = Published a nivel de Libro (no ecosistema).  
 - `standardVersion` actual: **0.1.0** + Draft.  
-- El `1.0.0` en Carta/Readme/Architecture **no** es publicación constitucional oficial.  
+- El `1.0.0` en Carta/Readme/Architecture **no** es publicación constitucional oficial. Publicación de Libro ≠ Official/Published 1.0.0 de ecosistema.  
 - **No inventar** `VERSION.md`, `CHANGELOG.md`, release o tag si no existen.  
 - **Git (estado operativo):** repositorio presente; remote `https://github.com/jpgsChile/web3-trust-native`; rama `master`; snapshot GitHub presente. Git **preserva**; no es autoridad constitucional ni publicación Official/Published. LICENSE = MIT / CODE_ONLY (no cubre Constitución, BOOK, DOCX, CDR, `.cursor` ni documentación histórica).
 - **Histórico (L3-RELEASE2):** `.git` local **sin** remote, **sin** commits, **sin** GitHub; la licencia pendiente bloqueaba el push público (RELEASE4).

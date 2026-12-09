@@ -363,11 +363,12 @@ La presente versión documental es **0.1.0 Draft**.
 
 No constituye publicación constitucional Official ni versión **1.0.0** publicada (CDR-003 / CDR-005).
 
-Migración observada en manifests / filesystem (no es Official ni Published de ecosistema):
+Migración observada en manifests / filesystem (no es Official ni Published de ecosistema 1.0.0):
 
 - L0, L1, L2: `human-reviewed` · Draft `0.1.0` · no Official · no Published
 - L3: `official` (cierre de migración del Libro; L3-PROM1) · Draft `0.1.0` · no Official de ecosistema · no Published · no L3-COMPLETE
-- L3-DA, L4–L8: cuerpo normativo en `original/*.docx`; `BOOK.md` stub; campo `source.migration` ausente
+- L3-DA: `BOOK.md` materializado · `pending-human-review` · Draft `0.1.0` · no Official · no Published
+- L4–L8: `BOOK.md` materializado · `human-reviewed` · Published `0.1.0` a nivel de Libro (Official/Published de Libro ≠ Official/Published de ecosistema). Open Items y límites de formalización preservados.
 
 Licencia: MIT (CODE_ONLY; titular Pablo Guzmán Sánchez, 2026). El archivo `LICENSE` está presente. MIT no cubre Constitución, BOOK, DOCX, CDR, `.cursor` ni documentación histórica.
 
